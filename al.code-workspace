@@ -1,8 +1,7 @@
 {
     "folders": [
-        {
-            "path": ".AL-Go"
-        }
+        {"path": ".AL-Go"},
+        {"path":"API Demo"}
     ],
     "settings": {}
 }
